@@ -1,5 +1,4 @@
-
-package io.github.elmergj.cinny.presentation.notes
+package io.github.elmergj.cinny.presentation.notes.editor
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope

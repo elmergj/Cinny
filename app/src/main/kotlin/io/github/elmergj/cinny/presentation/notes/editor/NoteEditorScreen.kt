@@ -1,5 +1,4 @@
-
-package io.github.elmergj.cinny.presentation.notes
+package io.github.elmergj.cinny.presentation.notes.editor
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column

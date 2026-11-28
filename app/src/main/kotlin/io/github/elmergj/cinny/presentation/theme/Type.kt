@@ -1,4 +1,4 @@
-package io.github.elmergj.cinny.ui.theme
+package io.github.elmergj.cinny.presentation.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
