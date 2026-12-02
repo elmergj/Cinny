@@ -8,11 +8,14 @@ data object Notes : NavKey
 
 @Serializable
 data class NoteEditor(
-    val noteId: Long? = null
+    val noteId: Long? = null,
+    val folderId: Long? = null
 ) : NavKey
 
 @Serializable
-data object Folders : NavKey
+data class Folder(
+    val folderId: Long
+) : NavKey
 
 @Serializable
 data object Reminders : NavKey

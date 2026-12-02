@@ -6,3 +6,4 @@ plugins {
     alias(libs.plugins.androidx.room3) apply false
     alias(libs.plugins.hilt) apply false
 }
+

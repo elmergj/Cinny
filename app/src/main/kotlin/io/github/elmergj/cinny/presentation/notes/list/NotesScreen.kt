@@ -5,9 +5,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 
 @Composable
-fun NotesScreen(modifier: Modifier = Modifier) {
+fun NotesScreen(
+    onNoteClick: (Long) -> Unit,
+    onFolderClick: (Long) -> Unit,
+    modifier: Modifier = Modifier
+) {
     Text(
-        text = "Notes",
+        text = "Notessssssssssssssssss",
         modifier = modifier
     )
 }

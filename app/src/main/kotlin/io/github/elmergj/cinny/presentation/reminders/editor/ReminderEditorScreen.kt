@@ -5,7 +5,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 
 @Composable
-fun ReminderEditorScreen(modifier: Modifier = Modifier) {
+fun ReminderEditorScreen(
+    reminderId: Long?,
+    onBack: () -> Unit,
+    modifier: Modifier = Modifier
+) {
     Text(
         text = "Reminder Editor",
         modifier = modifier
