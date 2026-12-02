@@ -11,7 +11,7 @@ fun NotesScreen(
     modifier: Modifier = Modifier
 ) {
     Text(
-        text = "Notessssssssssssssssss",
+        text = "Notes",
         modifier = modifier
     )
 }
