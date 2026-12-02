@@ -1,4 +1,4 @@
-package io.github.elmergj.cinny.ui.theme
+package io.github.elmergj.cinny.presentation.theme
 
 import androidx.compose.ui.graphics.Color
 

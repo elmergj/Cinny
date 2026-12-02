@@ -3,7 +3,6 @@ package io.github.elmergj.cinny.domain.usecase.notes
 
 import io.github.elmergj.cinny.domain.model.Note
 import io.github.elmergj.cinny.domain.repository.NoteRepository
-import javax.inject.Inject
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
@@ -14,6 +13,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import java.time.Instant
+import javax.inject.Inject
 import kotlin.time.Duration.Companion.milliseconds
 
 class NoteAutosaveCoordinator @Inject constructor(
@@ -65,11 +65,11 @@ class NoteAutosaveCoordinator @Inject constructor(
 
         debounceJob?.cancel()
 
-        // Only the timer is cancelled, never an active database write.
+        // Only the timer is canceled, never an active database write.
         debounceJob = scope.launch {
             delay(AUTOSAVE_DELAY)
 
-            // Run the write independently from the debounce timer.
+            // Run the write operation independently of the debounce timer.
             scope.launch {
                 flush()
             }
