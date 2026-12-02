@@ -1,4 +1,4 @@
-package io.github.elmergj.cinny.presentation.components
+package io.github.elmergj.cinny.presentation.components.state
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize

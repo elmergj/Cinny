@@ -1,4 +1,4 @@
-package io.github.elmergj.cinny.presentation.components
+package io.github.elmergj.cinny.presentation.components.dialog
 
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Text
